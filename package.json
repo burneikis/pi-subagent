@@ -1,0 +1,26 @@
+{
+  "name": "pi-subagent",
+  "version": "0.1.0",
+  "description": "Simple parallel worker subagents for pi (claude-sonnet-5-5).",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.8.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
